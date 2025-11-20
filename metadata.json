@@ -1,0 +1,4 @@
+{
+  "name": "Mongoose REST API Simulator",
+  "description": "An interactive educational dashboard that demonstrates how to build and test a Node.js, Express, and Mongoose REST API. Includes code generation and a Postman-like simulator."
+}
